@@ -1,0 +1,46 @@
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+
+# --- Environment Variables ---
+
+# --- Logs ---
+logs/
+*.log
+*.log.*
+log/
+debug.log
+
+# --- Editor & OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Vite ---
+.vite/
+*.tsbuildinfo
+
+# --- Server ---
+server/node_modules/
+server/dist/
+server/.env
+
+# --- Coverage / Testing ---
+coverage/
+*.lcov
+
+# --- Cache ---
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# --- Misc ---
+*.pem
+*.crt
+*.key
+config.bat
